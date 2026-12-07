@@ -51,7 +51,7 @@ cat > ~/.config/foot/foot.ini <<'EOF'
 font=JetBrainsMono Nerd Font:size=10
 pad=10x10
 
-[colors]
+[colors-dark]
 background=232527
 foreground=e6e6e6
 regular0=232627
